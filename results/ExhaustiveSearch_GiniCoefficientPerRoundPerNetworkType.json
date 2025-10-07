@@ -1,0 +1,27 @@
+{
+  "Parameters for Reproducibility": {
+    "VMIN": 0,
+    "VMAX": 1.0,
+    "SEED": 5
+  },
+  "Limits for Exhaustive Search Per Network": {
+    "Scale-free": {
+      "SF_LOW_NUM_NODES": 5,
+      "SF_HIGH_NUM_NODES": 100
+    },
+    "Small-world": {
+      "SW_LOW_NUM_NODES": 5,
+      "SW_HIGH_NUM_NODES": 100,
+      "SW_LOW_PROB": 1,
+      "SW_HIGH_PROB": 10,
+      "SW_NUM_EDGES_LOW": 2,
+      "SW_NUM_EDGES_STEP": 2
+    },
+    "Random": {
+      "R_NUM_NODES_LOW": 5,
+      "R_NUM_NODES_HIGH": 100,
+      "R_PROB_LOW": 1,
+      "R_PROB_HIGH": 50
+    }
+  }
+}
