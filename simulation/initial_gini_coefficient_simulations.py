@@ -762,7 +762,7 @@ R_PROB_HIGH = 50
 
 """ Plot Gini Coefficient Per Round """
 # You have the choice of whether to assign initial token to most highly connected node or a random one.
-which_one = "random"
+# which_one = "random"
 which_one = "most_connected"
 
 num_rounds = 25
